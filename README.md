@@ -35,19 +35,20 @@ Visual Studio Code
 Pytest
 
 # Project Structure:
-ai-live-speech-translator/
+
+ai-live-speech-translator
 │
-├── data/
-│   ├── raw/
-│   └── processed/
+├── data
+│   ├── raw
+│   └── processed
 │
-├── notebooks/
+├── notebooks
 │   ├── 01_literature_review_notes.ipynb
 │   ├── 02_audio_testing.ipynb
 │   ├── 03_speech_recognition_testing.ipynb
 │   └── 04_translation_evaluation.ipynb
 │
-├── src/
+├── src
 │   ├── audio_capture.py
 │   ├── speech_recognition.py
 │   ├── translation.py
@@ -55,16 +56,16 @@ ai-live-speech-translator/
 │   ├── evaluation.py
 │   └── utils.py
 │
-├── dashboard/
+├── dashboard
 │   └── app.py
 │
-├── outputs/
-│   ├── transcripts/
-│   ├── translations/
-│   ├── figures/
-│   └── evaluation_results/
+├── outputs
+│   ├── transcripts
+│   ├── translations
+│   ├── figures
+│   └── evaluation_results
 │
-├── tests/
+├── tests
 │
 ├── requirements.txt
 ├── README.md
@@ -86,19 +87,19 @@ Performance evaluation using accuracy and response-time metrics
 The project will follow an Agile and iterative development methodology. This approach is suitable because the system will need to be built, tested, improved, and evaluated in stages.
 
 The main development stages include:
-1. # Literature Review:
+# Literature Review:
 Research will be carried out on automatic speech recognition, neural machine translation, real-time subtitle generation, accessibility technologies, and AI-based communication support systems.
 
-2. # System Design:
+# System Design:
 The system architecture will be designed using a modular structure. The main modules will include audio capture, speech recognition, translation, subtitle generation, and the user interface.
 
-3. # System Development:
+# System Development:
 The system will be developed using Python and Streamlit. Whisper or Faster-Whisper will be used for speech recognition, while translation will be handled using translation APIs or open-source translation models.
 
-4. # Testing:
+# Testing:
 Functional testing, integration testing, performance testing, and user acceptance testing will be carried out to check whether the system works correctly.
 
-5. # Evaluation:
+# Evaluation:
 The system will be evaluated using Word Error Rate, translation accuracy, response time, and user satisfaction feedback.
 
 # Evaluation Metrics:
