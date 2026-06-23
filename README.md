@@ -34,21 +34,22 @@ GitHub
 Visual Studio Code
 Pytest
 
-# Project Structure:
+## Project Structure
 
-ai-live-speech-translator
+```text
+ai-live-speech-translator/
 │
-├── data
-│   ├── raw
-│   └── processed
+├── data/
+│   ├── raw/
+│   └── processed/
 │
-├── notebooks
+├── notebooks/
 │   ├── 01_literature_review_notes.ipynb
 │   ├── 02_audio_testing.ipynb
 │   ├── 03_speech_recognition_testing.ipynb
 │   └── 04_translation_evaluation.ipynb
 │
-├── src
+├── src/
 │   ├── audio_capture.py
 │   ├── speech_recognition.py
 │   ├── translation.py
@@ -56,21 +57,21 @@ ai-live-speech-translator
 │   ├── evaluation.py
 │   └── utils.py
 │
-├── dashboard
+├── dashboard/
 │   └── app.py
 │
-├── outputs
-│   ├── transcripts
-│   ├── translations
-│   ├── figures
-│   └── evaluation_results
+├── outputs/
+│   ├── transcripts/
+│   ├── translations/
+│   ├── figures/
+│   └── evaluation_results/
 │
-├── tests
+├── tests/
 │
 ├── requirements.txt
 ├── README.md
 └── .gitignore
-
+```
 # System Features:
 The proposed system will include:
 Microphone-based speech input
