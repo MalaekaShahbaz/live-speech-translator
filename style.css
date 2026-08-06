@@ -1,0 +1,43 @@
+.stApp {
+    background-color: #f6f8fc;
+}
+
+.main-title {
+    text-align: center;
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.main-description {
+    text-align: center;
+    color: #5f6368;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+.section-card {
+    background-color: white;
+    padding: 22px;
+    border-radius: 14px;
+    border: 1px solid #e2e5ea;
+    margin-bottom: 20px;
+}
+
+.status-ready {
+    background-color: #eef6ff;
+    border: 1px solid #b8d7ff;
+    padding: 12px;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+.subtitle-box {
+    background-color: #111827;
+    color: white;
+    padding: 25px;
+    min-height: 110px;
+    border-radius: 12px;
+    font-size: 22px;
+    text-align: center;
+}
