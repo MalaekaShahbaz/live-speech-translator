@@ -39,32 +39,20 @@ Pytest
 ```text
 ai-live-speech-translator/
 │
-├── data/
-│   ├── raw/
-│   └── processed/
-│
-├── notebooks/
-│   ├── 01_literature_review_notes.ipynb
-│   ├── 02_audio_testing.ipynb
-│   ├── 03_speech_recognition_testing.ipynb
-│   └── 04_translation_evaluation.ipynb
-│
-├── src/
+├── app/
+│   ├── main.py
 │   ├── audio_capture.py
-│   ├── speech_recognition.py
-│   ├── translation.py
-│   ├── subtitle_generation.py
-│   ├── evaluation.py
+│   ├── speech_to_text.py
+│   ├── translator.py
+│   ├── subtitles.py
 │   └── utils.py
 │
-├── dashboard/
-│   └── app.py
+├── samples/
+│   └── test_audio/
 │
 ├── outputs/
 │   ├── transcripts/
-│   ├── translations/
-│   ├── figures/
-│   └── evaluation_results/
+│   └── translations/
 │
 ├── tests/
 │
