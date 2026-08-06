@@ -1,6 +1,7 @@
 import streamlit as st
 
 
+# Load the CSS file used for the dashboard design
 def load_css():
     with open("style.css") as css_file:
         st.markdown(
@@ -11,6 +12,8 @@ def load_css():
 
 load_css()
 
+
+# Main heading and short description
 st.markdown(
     '<div class="main-title">🎙 AI Live Speech Translator</div>',
     unsafe_allow_html=True
@@ -23,8 +26,8 @@ st.markdown(
     unsafe_allow_html=True
 )
 
-st.markdown('<div class="section-card">', unsafe_allow_html=True)
 
+# Language selection section
 st.subheader("Choose Languages")
 
 source_language = st.selectbox(
@@ -64,49 +67,40 @@ target_language = st.selectbox(
     ]
 )
 
-st.markdown("</div>", unsafe_allow_html=True)
 
-st.markdown('<div class="section-card">', unsafe_allow_html=True)
-
+# Microphone section
 st.subheader("Microphone")
 
-button1, button2, button3 = st.columns(3)
-
-with button1:
-    start_button = st.button(
-        "🎤 Start",
-        use_container_width=True
-    )
-
-with button2:
-    stop_button = st.button(
-        "⏹ Stop",
-        use_container_width=True
-    )
-
-with button3:
-    clear_button = st.button(
-        "Clear",
-        use_container_width=True
-    )
-
-st.markdown(
-    '<div class="status-ready">Status: Ready to listen</div>',
-    unsafe_allow_html=True
+audio_recording = st.audio_input(
+    "Press the microphone button and record a short message"
 )
 
-st.markdown("</div>", unsafe_allow_html=True)
+if audio_recording is not None:
+    st.success("Recording received successfully.")
 
+    # Lets the user listen to the recording before it is processed
+    st.audio(audio_recording)
+
+    st.info(
+        "The next development stage will convert this recording into text."
+    )
+else:
+    st.info("Status: Ready to record")
+
+
+# Transcript area
 st.subheader("Original Speech")
 
 st.text_area(
     "Original transcript",
-    "Speech will appear here...",
+    value="Speech will appear here...",
     height=120,
     disabled=True,
     label_visibility="collapsed"
 )
 
+
+# Translated subtitle area
 st.subheader("Translated Subtitle")
 
 st.markdown(
@@ -115,3 +109,4 @@ st.markdown(
     '</div>',
     unsafe_allow_html=True
 )
+
