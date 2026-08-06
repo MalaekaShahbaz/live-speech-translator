@@ -107,6 +107,6 @@ st.markdown(
     '<div class="subtitle-box">'
     'Translation will appear here...'
     '</div>',
-    unsafe_allow_html=True
+    unsafe_allow_html=false
 )
 
