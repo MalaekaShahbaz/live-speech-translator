@@ -1,7 +1,7 @@
 import streamlit as st
 
 
-# Load the CSS file used for the dashboard design
+# Loads the dashboard styling from the CSS file
 def load_css():
     with open("style.css") as css_file:
         st.markdown(
@@ -13,7 +13,7 @@ def load_css():
 load_css()
 
 
-# Main heading and short description
+# Main title and short description
 st.markdown(
     '<div class="main-title">🎙 AI Live Speech Translator</div>',
     unsafe_allow_html=True
@@ -27,7 +27,7 @@ st.markdown(
 )
 
 
-# Language selection section
+# Language selection
 st.subheader("Choose Languages")
 
 source_language = st.selectbox(
@@ -68,27 +68,26 @@ target_language = st.selectbox(
 )
 
 
-# Microphone section
+# Microphone recording
 st.subheader("Microphone")
 
 audio_recording = st.audio_input(
-    "Press the microphone button and record a short message"
+    "Record a short message",
+    sample_rate=16000
 )
 
 if audio_recording is not None:
-    st.success("Recording received successfully.")
+    st.success("Audio recorded successfully")
 
-    # Lets the user listen to the recording before it is processed
+    # Plays the recording back so it can be checked
     st.audio(audio_recording)
 
-    st.info(
-        "The next development stage will convert this recording into text."
-    )
+    st.write("Recording is ready for speech recognition.")
 else:
-    st.info("Status: Ready to record")
+    st.info("Press the microphone button when you are ready to speak.")
 
 
-# Transcript area
+# Transcript output
 st.subheader("Original Speech")
 
 st.text_area(
@@ -100,7 +99,7 @@ st.text_area(
 )
 
 
-# Translated subtitle area
+# Translation output
 st.subheader("Translated Subtitle")
 
 st.markdown(
@@ -109,4 +108,3 @@ st.markdown(
     '</div>',
     unsafe_allow_html=True
 )
-
